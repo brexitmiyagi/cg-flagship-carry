@@ -1,0 +1,6 @@
+fund,as_of,commitment_m,remaining_fair_value_m,net_irr_pct,net_accrued_carry_m,source
+CP VII,2023-12-31,18510,22495,8,45,Carlyle 10-K/10-Q fund tables (cp_vii_quarterly.csv)
+CP VII,2024-06-30,18510,22883,8,26,same
+CP VII,2025-12-31,18510,22117,8,692,same
+CP VII,2026-03-31,18510,16911,8,409,Carlyle Q1 2026 10-Q fund table
+CP VIII,2026-03-31,14797,13179,11,227,Carlyle Q1 2026 10-Q fund table

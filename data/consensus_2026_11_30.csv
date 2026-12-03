@@ -1,0 +1,14 @@
+ticker,period,eps_consensus,n,low,high,source
+CG,Q4 2026,0.55,17,0.49,0.62,Seeking Alpha estimates page 30 Nov 2026
+CG,Q4 2026,0.58,7,0.51,0.72,Nasdaq earnings forecast 30 Nov 2026
+CG,Q1 2027,1.12,13,1.02,1.26,Seeking Alpha
+CG,Q2 2027,1.12,12,1.01,1.19,Seeking Alpha
+CG,Q3 2027,1.27,12,1.13,1.41,Seeking Alpha
+CG,Q4 2027,1.27,11,1.15,1.38,Seeking Alpha
+CG,FY 2026,3.63,18,3.57,3.70,Seeking Alpha
+CG,FY 2027,4.84,19,4.35,5.25,Seeking Alpha
+CG,FY 2027,5.04,9,4.61,6.07,Nasdaq
+CG,FY 2028,5.68,14,5.19,6.00,Seeking Alpha
+BX,FY 2027,7.36,25,6.82,7.95,Seeking Alpha
+TPG,FY 2027,3.60,17,3.13,3.81,Seeking Alpha
+ARES,FY 2027,6.98,18,6.55,7.40,Seeking Alpha

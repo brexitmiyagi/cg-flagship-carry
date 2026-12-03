@@ -1,0 +1,12 @@
+firm,fund,vintage_or_period_start,role,net_irr_pct,gross_irr_pct,source,second_source,invested_m,realized_m
+KKR,Americas Fund XII,2017,US flagship,19.0,22.9,KKR 10-Q Q3 2026,,12979,22518
+KKR,Asian Fund III,2017,regional flagship,18.0,23.0,KKR 10-Q Q3 2026,,8343,12580
+KKR,European Fund V,2019,regional flagship,8.2,10.7,KKR 10-Q Q3 2026,,6000,3444
+Apollo,Fund IX,2018,US flagship,12,18,Apollo 10-Q Q3 2026,,23715,20049
+Blackstone,BCP VIII,2020 (investment period from Feb 2020),US flagship,9,,Blackstone Q3 2026 release (total net IRR),Blackstone 10-Q Q3 2026,,11277.806
+Blackstone,BCP Asia I,2017 (investment period from Dec 2017),regional flagship,19,,Blackstone Q3 2026 release (total net IRR),,,3790.199
+TPG,TPG VIII,2019,US flagship,13,19,TPG 10-Q Q3 2026,TPG Q3 2026 release,10813,6327
+TPG,Asia VII,2017,regional flagship,10,16,TPG 10-Q Q3 2026,,4628,4168
+Carlyle,CP VII,2018 (investment period from May 2018),US flagship,8,10,Carlyle 10-Q Q3 2026,,17787,13732
+Carlyle,CAP V,2018 (investment period from Jun 2018),regional flagship,5,10,Carlyle 10-Q Q3 2026,,7185,3235
+Carlyle,CEP V,2018 (investment period from Oct 2018),regional flagship,,,Carlyle 10-Q Q3 2026 (net IRR shown as Neg),,6090,1794

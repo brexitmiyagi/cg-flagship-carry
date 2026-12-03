@@ -1,0 +1,9 @@
+item,value,source
+shares_out_2025_12_31_m,357.4,Carlyle Q3 2026 10-Q statement of changes in equity
+shares_out_2026_09_30_m,353.7,same
+shares_repurchased_9m_m,10.6,same
+repurchased_9m_usd_m,490.0,same; XBRL StockRepurchasedDuringPeriodValue 2026-01-01 to 2026-09-30
+net_shares_issued_for_awards_9m_m,6.9,same equity statement
+repurchased_q2_usd_m,300.0,XBRL StockRepurchasedDuringPeriodValue 2026-04-01 to 2026-06-30 (Q2 10-Q)
+repurchased_q3_usd_m,125.0,XBRL StockRepurchasedDuringPeriodValue 2026-07-01 to 2026-09-30; equity statement
+authorization_remaining_2026_09_30_usd_m,1510.0,Q3 2026 10-Q Part II Item 2 table ($2.0bn reset on 26 Feb 2026)

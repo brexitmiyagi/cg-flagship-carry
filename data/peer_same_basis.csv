@@ -1,0 +1,5 @@
+ticker,price_2026_12_02,shares_m,net_accrued_carry_m,investments_m,cash_m,debt_m,ttm_fre_m,source
+CG,41.00,353.914742,2135.8,3348.0,1583.5,3016.7,1240.7,Carlyle Q3 2026 10-Q: investments attributable net of CLO borrowings; FRE TTM from segment notes
+BX,122.49,1243.6,7263,13216,3038,13076,6438.7,"Blackstone Q3 2026 8-K ex 99.1: cash 3,038; corporate treasury and other 10,155 + GP/fund 3,061 = 13,216; net accrued 7,263; debt at par 13,076; shares = 23,517 / 18.91; FRE 9M26 4,903.5 + FY25 5,737.5 - 9M25 4,202.2"
+TPG,49.50,384.548178,1454,1787,112,2279,1209.4,"TPG Q3 2026 8-K earnings release: non-GAAP balance sheet; diluted Class A incl. common units 384,548,178; LTM FRE 1,209.4"
+ARES,137.26,345.467337,1191.2,3068.1,597.7,4778.2,2007.4,"Ares Q3 2026 8-K ex 99.1/99.2: unconsolidated investments and net accrued performance income; term debt 2,963.2 + revolver 1,815.0; shares used for realized income; FRE 9M26 1,479.7 + FY25 1,775.3 - 9M25 1,247.6"

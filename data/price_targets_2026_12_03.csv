@@ -1,0 +1,2 @@
+source,analysts,average,low,high,pulled
+Nasdaq analyst price targets (api.nasdaq.com/api/analyst/CG/targetprice),11,48.27,39,62,2026-12-03 (re-pulled about 16:30 Istanbul; morning pull was 48.36 avg and 40 low)

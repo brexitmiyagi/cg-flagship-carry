@@ -1,0 +1,40 @@
+item,value_m,period,source
+de_total,432.5,Q3 2026,10-Q Q3 2026 segment table
+de_total,368.4,Q3 2025,10-Q Q3 2026 segment table
+de_total,1231.8,9M 2026,10-Q Q3 2026 segment table
+de_total,1254.8,9M 2025,10-Q Q3 2026 segment table
+de_total,1691.2,FY 2025,10-K 2025 segment table
+fre_total,292.6,Q3 2026,10-Q Q3 2026
+fre_total,311.9,Q3 2025,10-Q Q3 2026
+fre_total,950.3,9M 2026,10-Q Q3 2026
+fre_total,945.8,9M 2025,10-Q Q3 2026
+fre_total,1236.2,FY 2025,10-K 2025
+pe_fund_mgmt_fees,272.6,Q3 2026,10-Q Q3 2026
+pe_fund_mgmt_fees,295.0,Q3 2025,10-Q Q3 2026
+pe_fund_mgmt_fees,840.3,9M 2026,10-Q Q3 2026
+pe_fund_mgmt_fees,880.4,9M 2025,10-Q Q3 2026
+pe_fund_mgmt_fees,1176.3,FY 2025,10-K 2025
+realized_net_perf_rev,99.8,Q3 2026,10-Q Q3 2026
+realized_net_perf_rev,19.1,Q3 2025,10-Q Q3 2026
+gaap_performance_allocations,-626.6,Q3 2026,10-Q Q3 2026 income statement
+gaap_performance_allocations,-1263.0,9M 2026,10-Q Q3 2026 income statement
+realized_performance_revenues,286.0,Q3 2026,10-Q Q3 2026 segment
+realized_performance_revenues,662.6,9M 2026,10-Q Q3 2026 segment
+accrued_performance_allocations,5801.3,2026-09-30,10-Q balance sheet note
+accrued_performance_allocations,7620.3,2025-12-31,10-Q balance sheet note
+accrued_perf_alloc_comp,3959.7,2026-09-30,10-Q net accrued reconciliation
+accrued_perf_alloc_ngp,377.1,2026-09-30,10-Q net accrued reconciliation
+net_accrued_corporate_pe,733.8,2026-09-30,10-Q
+net_accrued_infra_natres,445.0,2026-09-30,10-Q
+net_accrued_real_estate,11.2,2026-09-30,10-Q
+net_accrued_global_credit,326.6,2026-09-30,10-Q
+net_accrued_alpinvest,619.2,2026-09-30,10-Q
+investments_attributable,3715.7,2026-09-30,10-Q
+investments_attributable,3617.8,2025-12-31,10-K
+debt_obligations,3016.7,2026-09-30,10-Q
+debt_obligations,2997.0,2025-12-31,10-K
+cash,1583.5,2026-09-30,10-Q
+cash,1970.2,2025-12-31,10-K
+gaap_pretax_loss,-77,Q3 2026,8-K Ex 99.1
+saro_form144_shares,19840269,2026-02-26,Form 144 filed by Carlyle Partners VII S1 Holdings II L.P. (accession 0001493152-26-008223)
+saro_form144_value,632904581,2026-02-26,same

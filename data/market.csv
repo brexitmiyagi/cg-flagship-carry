@@ -1,0 +1,20 @@
+item,value,date,source
+cg_close,40.70,2026-11-27,Nasdaq historical + second feed
+cg_close,59.11,2025-12-31,Nasdaq historical
+cg_close,36.00,2026-11-20,Nasdaq historical
+cg_close,66.12,2026-01-15,Nasdaq historical (52-week high in pull)
+cg_shares,353914742,2026-11-03,10-Q Q3 2026 cover (dei)
+cg_shares,360410486,2025-11-04,10-Q Q3 2025 cover (dei)
+mdln_close,39.44,2026-06-30,Nasdaq historical
+mdln_close,34.70,2026-09-30,Nasdaq historical
+mdln_close,37.68,2026-11-17,Nasdaq historical
+mdln_close,41.19,2026-11-27,second price feed
+saro_close,29.91,2026-06-30,Nasdaq historical
+saro_close,21.35,2026-09-30,Nasdaq historical
+saro_close,28.09,2026-11-27,second price feed
+cg_close,40.60,2026-12-01,Seeking Alpha and Nasdaq historical
+mdln_close,39.73,2026-12-01,Seeking Alpha and Nasdaq historical
+saro_close,28.09,2026-12-01,Seeking Alpha and Nasdaq historical
+cg_close,41.00,2026-12-02,Seeking Alpha and Nasdaq historical
+mdln_close,38.03,2026-12-02,Seeking Alpha and Nasdaq historical
+saro_close,28.93,2026-12-02,Seeking Alpha and Nasdaq historical

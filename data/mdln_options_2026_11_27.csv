@@ -1,0 +1,8 @@
+expiry,strike,call_bid,call_ask,source
+2026-12-18,40,2.00,2.25,Nasdaq option chain (quotes as of 27 Nov close)
+2026-12-18,42.5,0.75,1.05,same
+2027-01-15,40,2.80,3.00,same
+2027-01-15,42.5,1.40,1.70,same
+2027-01-15,45,0.70,0.85,same
+2027-02-19,40,3.40,3.80,same
+2027-02-19,42.5,2.20,2.50,same

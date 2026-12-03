@@ -1,0 +1,12 @@
+firm,type,predecessor,pred_committed_m,pred_start,successor,succ_committed_m,succ_start,source
+Carlyle,US flagship,CP VII,18510,2018.37,CP VIII,14797,2021.79,Carlyle Q3 2026 10-Q fund table (investment period start dates)
+Apollo,US flagship,Fund IX,24729,2018,Fund X,19877,2023,Apollo Q3 2026 10-Q (vintage years)
+Blackstone,US flagship,BCP VIII,25820.032,2020.12,BCP IX,21816.025,2024.29,Blackstone Q3 2026 release and 10-Q (investment period start dates)
+TPG,US flagship,TPG VIII,11505,2019,TPG IX,12014,2022,TPG Q3 2026 10-Q (vintage years)
+TPG,US flagship,TPG IX,12014,2022,TPG X,13811,2025,TPG Q3 2026 10-Q (vintage years)
+KKR,US flagship,Americas Fund XII,13500,2017,North America Fund XIII,18400,2021,KKR Q3 2026 10-Q (vintage years)
+Carlyle,regional,CAP V,6554,2018.46,CAP VI,2886,2024.46,Carlyle Q3 2026 10-Q fund table (investment period start dates)
+KKR,regional,Asian Fund III,9000,2017,Asian Fund IV,14735,2020,KKR Q3 2026 10-Q
+KKR,regional,European Fund V,6377,2019,European Fund VI,7514,2022,KKR Q3 2026 10-Q
+TPG,regional,Asia VII,4630,2017,Asia VIII,5259,2022,TPG Q3 2026 10-Q
+Blackstone,regional,BCP Asia I,2437.192,2017.96,BCP Asia II,6838.030,2021.71,Blackstone Q3 2026 release (investment period start dates)

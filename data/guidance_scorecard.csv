@@ -1,0 +1,6 @@
+date,who,statement,measure,status_2026_11_30,source
+2026-02-26,Carlyle 8-K,"End-2028 targets: FRE $1.9bn+, inflows $200bn+, DE $6.00+",FRE and DE in 2028,"Off track on my model: 2028 FRE $1.34bn, DE $4.58",8-K 26 Feb 2026; quarterly_model.py
+2026 (Q3 call),CFO,"Full-year FRE growth mid-single digits, '1% or 2% either side'",FY2026 FRE,"9M FRE +0.5% ($950.3m vs $945.8m); needs Q4 of about $311m to $360m",Q3 2026 call; 10-Q
+2026-11-05,CFO,"Pending fee-earning AUM 'will give us more than $230 million of annualized management fees once fully activated'",fund management fees,"Pending was $19-21bn a year earlier; 9M 2026 fund management fees fell 2.2% ($1,651.5m vs $1,689.0m)",Q3 2026 call; 10-Q
+2026-11-05,CFO,"'We expect management fees to step up meaningfully in 2027 as we activate the next generation of our flagship funds'",2027 fees,"My base case has 2027 FRE about flat on 2026",Q3 2026 call; quarterly_model.py
+2026-11-05,CEO,"CP IX first close 'coming up in the next couple of months'; Bloomberg (10 Jun) reported first close targeted by year end",CP IX first close,Open,Q3 2026 call; Bloomberg 10 Jun 2026

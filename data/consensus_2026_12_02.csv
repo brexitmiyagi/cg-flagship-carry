@@ -1,0 +1,8 @@
+ticker,period,eps_consensus,n,low,high,revenue_consensus_m,source
+CG,Q4 2026,0.55,17,,,854.0,Seeking Alpha estimates API 2 Dec 2026
+CG,Q4 2026,0.58,7,0.51,0.72,,Nasdaq earnings forecast 2 Dec 2026
+CG,FY 2026,3.63,18,,,3691.9,Seeking Alpha
+CG,FY 2026,3.65,9,3.57,3.75,,Nasdaq
+CG,FY 2027,4.84,19,,,4597.6,Seeking Alpha
+CG,FY 2027,5.04,9,4.61,6.07,,Nasdaq
+CG,FY 2028,5.92,6,5.46,6.77,,Nasdaq

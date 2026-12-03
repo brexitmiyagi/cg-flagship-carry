@@ -1,0 +1,7 @@
+item,value,source
+us_10y_treasury_2026_12_01,0.0506,FRED DGS10
+implied_erp_2026_12_01,0.0462,"Damodaran home page, Implied ERP on December 1, 2026 (trailing 12 month, adjusted payout)"
+cg_beta_24m,1.673114,Seeking Alpha beta24
+cg_beta_60m,1.829539,Seeking Alpha beta60
+us_10y_treasury_2025_12_31,0.0418,FRED DGS10 and Treasury daily par yield curve (both 4.18%)
+us_10y_treasury_2026_12_02,0.0507,Treasury daily par yield curve (FRED 2026-12-01 5.06% matches Treasury)

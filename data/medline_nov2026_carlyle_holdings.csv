@@ -1,0 +1,8 @@
+item,value,source
+carlyle_total_before,187083713,"MDLN 424B4 17 Nov 2026 ownership table: Carlyle Class A 125,454,241 + Class B 61,629,472 (equals Carlyle 13F at 30 Sep)"
+cp_circle_after,149840271,"MDLN 424B4 17 Nov 2026 footnote 5: CP Circle ML-1..ML-7 and UNLV holdings after the offering"
+carlyle_after,176362328,"MDLN 424B4 17 Nov 2026 footnote 5: all Carlyle Funds after the offering"
+carlyle_class_a_sold_or_repurchased,10970262,"Carlyle Form 4 filed 25 Nov 2026 (0001493152-26-054235): 10,415,787 sold to underwriters + 554,475 repurchased by Medline"
+cp_circle_class_a_sold_or_repurchased,10050056,"same Form 4, footnotes F1 and F2, CP Circle entities only"
+common_units_repurchased,306728,"same Form 4: 240,260 (CP Circle ML-1) + 66,468 (CP Circle UNLV)"
+price_to_sellers,35.05625,"MDLN 424B4 17 Nov 2026 and Form 4 ($35.0563)"

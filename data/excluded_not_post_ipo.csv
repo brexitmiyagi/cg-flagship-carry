@@ -1,0 +1,3 @@
+issuer,ticker,holder,last_disclosed,document,pledged_shares,loan_usd_m,loan_as_of,agent_or_lenders,note
+Henry Schein,HSIC,KKR,2025-08-15,SC 13D/A,15263662,300,2025-08-14,UBS (agent); Mizuho,
+OceanFirst Financial,OCFC,Warburg Pincus,2026-08-19,SC 13D/A,6415008,61.5,2026-08-18,HSBC (agent),"plus 1,214 non-voting preferred"

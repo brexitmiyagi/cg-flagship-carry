@@ -1,0 +1,21 @@
+item,value,unit,source
+gpe_fund_mgmt_fees_q3_2026,272.6,usd_m,Carlyle Q3 2026 10-Q GPE segment table
+gpe_fund_mgmt_fees_q3_2025,295.0,usd_m,Carlyle Q3 2026 10-Q GPE segment table
+gpe_fee_earning_aum_2026_09_30,96100,usd_m,Carlyle Q3 2026 10-Q GPE results text
+gpe_fee_earning_aum_2025_09_30,101100,usd_m,Carlyle Q3 2026 10-Q GPE results text
+fre_margin_q3_2026,0.47,ratio,Carlyle Q3 2026 earnings call (CFO)
+cp_viii_committed,14797,usd_m,Carlyle Q3 2026 10-Q fund table
+cp_viii_invested,12225,usd_m,Carlyle Q3 2026 10-Q fund table
+cp_viii_remaining_value,14825,usd_m,Carlyle Q3 2026 10-Q fund table
+cp_vii_committed,18510,usd_m,Carlyle Q3 2026 10-Q fund table
+cp_vii_invested,17787,usd_m,Carlyle Q3 2026 10-Q fund table
+cp_vii_realized,13732,usd_m,Carlyle Q3 2026 10-Q fund table
+potomac_total,8500,usd_m,Bloomberg via Gulf Times 4 May 2026
+potomac_cp_vii_viii_stakes,3500,usd_m,Bloomberg via Gulf Times 4 May 2026
+potomac_cp_ix_commitment,5000,usd_m,Bloomberg via Gulf Times 4 May 2026 (more than); Q3 2026 call
+giveback_accrued_2025_12_31,72.8,usd_m,Carlyle Q3 2026 10-Q balance sheet
+giveback_accrued_2026_09_30,120.2,usd_m,Carlyle Q3 2026 10-Q balance sheet
+giveback_net_to_carlyle_2026_09_30,68.5,usd_m,Carlyle Q3 2026 10-Q Note 7
+giveback_if_worthless,1500,usd_m,Carlyle Q3 2026 10-Q Note 7
+warehoused_commitment,500.0,usd_m,Carlyle Q3 2026 10-Q Note 7
+warehoused_sold_by_2026_09_30,450.2,usd_m,Carlyle Q3 2026 10-Q Note 7

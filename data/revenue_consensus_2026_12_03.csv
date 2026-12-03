@@ -1,0 +1,3 @@
+period,revenue_consensus_m,low_m,high_m,n,source
+FY2026,3691.9,3584.2,3802.3,9,Seeking Alpha estimates API 3 Dec 2026 (revenue = total segment revenues; SA actuals match Carlyle's segment revenues for the last five quarters)
+FY2027,4597.6,4266.8,4937.3,9,same

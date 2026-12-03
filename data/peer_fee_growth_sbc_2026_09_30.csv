@@ -1,0 +1,20 @@
+item,firm,value_9m_2026,value_9m_2025,unit,source
+equity_based_comp,CG,336.6,287.1,usd_m,Carlyle Q3 2026 10-Q cash flow statement
+equity_based_comp,BX,1271.490,1106.762,usd_m,Blackstone Q3 2026 10-Q statement of changes in equity (total incl. non-controlling interests)
+equity_based_comp,TPG,700.498,573.836,usd_m,TPG Q3 2026 10-Q
+equity_based_comp,ARES,469.105,383.004,usd_m,Ares Q3 2026 earnings release (equity compensation expense)
+fre,CG,950.3,945.8,usd_m,Carlyle Q3 2026 10-Q segment note (sum of three segments)
+fre,BX,4903.461,4202.236,usd_m,Blackstone Q3 2026 release
+fre,ARES,1479.659,1247.597,usd_m,Ares Q3 2026 release
+fre,KKR,3546.493,2742.293,usd_m,KKR Q3 2026 10-Q
+fre_segment,CG Global Credit,323.7,299.4,usd_m,Carlyle Q3 2026 10-Q segment note
+fre_segment,CG AlpInvest,222.1,221.3,usd_m,same
+fre_segment,CG Global Private Equity,404.5,425.1,usd_m,same
+fre_segment,BX Credit & Insurance,1065.016,1044.730,usd_m,Blackstone Q3 2026 release
+fre_segment,BX Private Equity,1932.745,1387.271,usd_m,Blackstone Q3 2026 release
+mgmt_fees,CG Global Credit,457.1,456.1,usd_m,Carlyle Q3 2026 10-Q segment note (fund management fees)
+mgmt_fees,CG AlpInvest,354.1,352.5,usd_m,same
+mgmt_fees,CG Global Private Equity,840.3,880.4,usd_m,same
+mgmt_fees,BX Credit & Insurance,1605.655,1414.846,usd_m,Blackstone Q3 2026 release (management and advisory fees net)
+mgmt_fees,ARES,3064.206,2689.371,usd_m,Ares Q3 2026 release
+fre_margin,ARES,42.4,41.4,pct,Ares Q3 2026 release
