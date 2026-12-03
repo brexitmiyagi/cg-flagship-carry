@@ -1,0 +1,36 @@
+1) Fee-earning AUM by what the fee is charged on, $m
+   2023-12-31 -> 2026-09-30
+      funds (commitments, invested capital, NAV)     20,778 ->   32,486  +56.3%  (+11,708)
+      CLOs (collateral at par)                       49,999 ->   40,418  -19.2%  (-9,581)
+      Fortitude and other fair value                 84,461 ->   90,821   +7.5%  (+6,360)
+      total                                         155,238 ->  163,725   +5.5%
+   2025-09-30 -> 2026-09-30
+      funds (commitments, invested capital, NAV)     27,435 ->   32,486  +18.4%  (+5,051)
+      CLOs (collateral at par)                       43,929 ->   40,418   -8.0%  (-3,511)
+      Fortitude and other fair value                 95,800 ->   90,821   -5.2%  (-4,979)
+      total                                         167,164 ->  163,725   -2.1%
+   fund-style fee-earning AUM compounded 17.6% a year over 11 quarters; its share of the total went 13% -> 20%
+   Q3 2026 alone: fair value and other -4,807m; the 10-Q puts the quarter's $5.7bn market decline mainly on Fortitude assets after rates rose
+
+2) Quarterly rollforward, $m
+   quarter   inflows  outflows  net flow   market     FX       end
+   2024Q1      2,761    -2,960      -199   -1,338   -273   153,428
+   2024Q2      4,861    -2,804     2,057       23    -71   155,437
+   2024Q3      2,594    -3,137      -543    3,868    399   159,161
+   2024Q4      5,173    -3,619     1,554   -5,843   -686   154,186
+   2025Q1      7,811    -3,113     4,698    1,465    382   160,731
+   2025Q2      4,470    -3,415     1,055      237    761   162,784
+   2025Q3      8,983    -4,878     4,105      278     -3   167,164
+   2025Q4      5,542    -2,457     3,085     -768    -21   169,460
+   2026Q1      3,284    -4,520    -1,236   -1,619   -167   166,438
+   2026Q2      4,605    -2,634     1,971     -683    -96   167,630
+   2026Q3      5,076    -3,174     1,902   -5,749    -58   163,725
+   LTM to Q3 2025: inflows 26,437, outflows -15,025, net flow +11,412 (+7.2% of opening), market and other -3,863
+   LTM to Q3 2026: inflows 18,507, outflows -12,785, net flow +5,722 (+3.4% of opening), market and other -8,819
+   LTM inflows -30%
+
+3) What the fee revenue is made of, nine months ($m)
+   2025: fee revenue 672.1; management fees 68%, performance-related fees 13%, capital markets and transaction fees 19%
+   2026: fee revenue 744.3; management fees 61%, performance-related fees 16%, capital markets and transaction fees 22%
+   FRE 323.7m. Without capital markets fees and the $19m one-off: $138m if every cost stays (43%), $243m if those fees carried the 43% segment margin (75%)
+   so 43% to 75% of this year's Credit FRE came from fees that recur

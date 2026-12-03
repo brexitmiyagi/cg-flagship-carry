@@ -1,0 +1,18 @@
+Growth for 5 years then 3%, at 11%: Credit bear -3% = 9.1x, base +1% = 10.8x, bull +6% = 13.3x | AlpInvest bear +5% = 12.8x, base +10% = 15.6x, bull +14% = 18.3x
+PE fee schedule (CP VIII steps down when CP IX starts): bear $2,657m, base $3,236m, bull $3,587m
+
+Base $38.77, total return -2.0%
+One lever at a time:
+   AlpInvest grows 14% (bull)                   $ 40.47 (+1.70)
+   AlpInvest grows 5% (bear)                    $ 36.95 (-1.82)
+   Credit grows 6% (bull)                       $ 41.23 (+2.46)
+   Credit shrinks 3% (bear)                     $ 37.10 (-1.67)
+   CP IX the size of CP VIII                    $ 39.76 (+0.99)
+   No CP IX                                     $ 37.14 (-1.64)
+   Carry and investments at full value          $ 41.23 (+2.45)
+   Carry 50%, investments 80%                   $ 36.32 (-2.45)
+   Half of the $230m pending fees, net, on top  $ 40.11 (+1.33)
+All levers: bear $31.19, bull $46.37
+CP IX on CP VIII path + Credit growing 6%: $42.22 (+6.4%)
+Target $38.77; BUY below $34.93; SELL above $40.17
+With AlpInvest at its base growth, the price leaves 10.6x for Credit, about +0.5% growth

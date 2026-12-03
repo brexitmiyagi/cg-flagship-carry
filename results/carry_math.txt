@@ -1,0 +1,48 @@
+1) CP VII has sat on its hurdle
+   quarters with net IRR printed at 8%: 16 (2022-12-31 to 2026-09-30)
+   net accrued carry over those quarters ran from $1m (2026-09-30) to $692m (2025-12-31)
+   gross IRR 23% at 2021-12-31 -> 10% at 2026-09-30
+
+2) 2026 so far
+   CP VII realized $5,522m in 9 months; remaining value $22117m -> $15136m
+   CP VII total value $30,327m -> $28,868m, change $-1,459m (-4.8%)
+   CP VII net accrued carry $692m -> $1m (-691m); all of Carlyle -723.5m; CP VII share 96%
+   per share: CP VII -1.95, Carlyle total net accrued now $6.03
+   comp share of accrued carry at 30 Sep: 64%
+
+3) Q3 sensitivity
+   Q3: CP VII total value -957m, net carry to Carlyle -255m -> 26.6% of each dollar
+   13F Medline + StandardAero: $9,909m -> $8,298m (-1,611m); 30 Sep value vs CP VII remaining value 55% (13F includes co-invest vehicles)
+   Medline Inc: $39.44 -> $34.70 (-12.0%)
+   Standardaero Inc: $29.91 -> $21.35 (-28.6%)
+
+4) The time cost
+   at 8% on $15,136m of remaining value: about $1,211m a year of gains needed to stay at the hurdle
+   at the Q3 slope that is about $323m a year of Carlyle net carry, $81m a quarter, if nothing moves
+
+5) Medline secondary and Q4 so far
+   Carlyle funds held 187,083,713 before the offering; CP VII entities 160,197,055 (85.6%)
+   disposed (option exercised, plus the Medline repurchase): Carlyle 11,276,990, CP VII 10,356,784
+   at $35.05625 to the sellers: Carlyle $395.3m, CP VII $363.1m
+   offer $35.50 vs $37.68 close that day (-5.8%)
+   Medline +9.6%, StandardAero +35.5% since 30 Sep
+   CP VII side (Medline via CP VII entities, all of the 13F StandardAero) ~ $1,144m
+   at the Q3 slope ~ $305m of net carry back, $0.86 a share
+
+6) Fees and what the market pays for them
+   TTM FRE $1,240.7m (FY2025 $1,236.2m); TTM DE $1,668.2m
+   Q3 FRE -6.2%; PE fund fees Q3 -7.6%; Q3 DE +17.4%
+   market cap $21,304m at YE2025 -> $14,511m now; price implies 12.8x pre-tax FRE then, 8.1x now
+   stock -30.6% since YE; net accrued carry fell -2.04 a share; price fell 18.11
+   each 1x of FRE is $3.51 a share; carry + investments - net debt = $12.48 a share
+   at 7x: $37.02
+   at 8x: $40.53
+   at 9x: $44.03
+   at 10x: $47.54
+   at 12x: $54.55
+   target at 9x: $44.03; with $1.40 of dividends +10.8%
+   price where the market pays 7x: $37.02; 10x: $47.54
+
+7) Dated calls
+   Q4 2025 PE fund management fees $295.9m (the bar for call 3)
+   CP VIII at 30 Sep 2026: net IRR 10%, gross 18%, net accrued carry $241m (10-Q fund table)

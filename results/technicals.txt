@@ -1,0 +1,8 @@
+2 Dec: close $41.00, 50-day $39.14, 200-day $45.05
+Friday closes at or above the 200-day since 13 Feb: 0
+first weekly point with the 50-day under the 200-day: 2026-03-13 (daily cross on 2026-03-12)
+two lowest Friday closes since September: $36.00 on 2026-11-20, $36.38 on 2026-10-16
+first Friday back above the 50-day in November: 2026-11-27
+2 Dec indexed: CG 69.4, peer average 80.4
+last week CG at or above the peer average: 2026-05-22
+gap at 31 Jul: 1.5 points; at 2 Dec: 11.0

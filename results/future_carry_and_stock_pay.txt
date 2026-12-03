@@ -1,0 +1,28 @@
+1) Future carry
+   balance $2,135.8m; carry factor with 2022-26 marks 55.8%, balance alone 47.8% (after tax)
+   value with no future carry at all: $37.15 a share (my target credits $0.48 through the marks)
+   $41 pays $1,363m ($3.85 a share) for future carry = $249m a year of new net carry, growing 3%
+   what Carlyle generated (change in balance plus realized, net of carry compensation):
+      2021-12-31: +3,092.3  (1.00 yr)
+      2022-12-31: +1,069.1  (1.00 yr)
+      2023-12-31: -1,054.8  (1.00 yr)
+      2024-12-31:   +725.2  (1.00 yr)
+      2025-12-31:   +478.7  (1.00 yr)
+      2026-09-30:   -488.6  (0.75 yr)
+   2022 to Q3 2026                    $   154m a year -> value $39.52, return -0.2%, SELL
+   2022 to 2025                       $   305m a year -> value $41.85, return +5.5%, SELL
+   2021 to 2025, with the 2021 boom   $   862m a year -> value $50.47, return +26.5%, BUY
+   the SELL holds unless new net carry runs above $338m a year for good (value $42.37)
+
+   where gross accrued carry sits (Carlyle does not disclose it fund by fund beyond its largest fund):
+      Global Private Equity   5,021.1 ->  3,164.8  -37.0%
+      Global Credit             724.6 ->    918.5  +26.8%
+      Carlyle AlpInvest       1,874.6 ->  1,718.0   -8.4%
+      Total                   7,620.3 ->  5,801.3  -23.9%
+      CP VIII about 12% of the total at 30 Sep 2026, about $696m gross
+
+2) Stock pay
+   equity-based compensation added back to DE: $341.1m in 9M 2026, about $455m a year, 37% of trailing FRE
+   $1.29 a share before tax, $1.05 after; 2027 P/DE 9.4x as reported, 12.5x after stock pay
+   charging 100% of it to the fee business at my blended 10.4x: -$10.92 a share
+   charging 50% of it to the fee business at my blended 10.4x: -$5.46 a share

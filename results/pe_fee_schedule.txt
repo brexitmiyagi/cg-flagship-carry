@@ -1,0 +1,16 @@
+Calibration: 25 PE, real estate and natural resources funds in the fee table; rate 1.13%, FRE margin 48.2%, run-off 9 years
+
+Bear: no CP IX
+  table funds $692m of fees now, residual $398m held flat
+  2027: fees $1,028m FRE $495m  2028: fees $953m FRE $459m  2030: fees $814m FRE $392m  2033: fees $668m FRE $322m  2036: fees $754m FRE $363m  2040: fees $711m FRE $343m
+  PV 2027-2040 $2,201m + terminal (growth -1.4%) $456m = $2,657m, $7.51 a share, 6.0x after-tax TTM PE FRE
+
+Base: CP IX 20% smaller than CP VIII, each later CP fund 20% smaller again
+  table funds $692m of fees now, residual $398m held flat
+  2027: fees $1,132m FRE $545m  2028: fees $1,083m FRE $521m  2030: fees $944m FRE $455m  2033: fees $892m FRE $430m  2036: fees $937m FRE $451m  2040: fees $909m FRE $438m
+  PV 2027-2040 $2,618m + terminal (growth -0.8%) $619m = $3,236m, $9.14 a share, 7.3x after-tax TTM PE FRE
+
+Bull: CP IX and later CP funds the size of CP VIII
+  table funds $692m of fees now, residual $398m held flat
+  2027: fees $1,166m FRE $562m  2028: fees $1,116m FRE $538m  2030: fees $977m FRE $471m  2033: fees $982m FRE $473m  2036: fees $1,018m FRE $490m  2040: fees $1,046m FRE $504m
+  PV 2027-2040 $2,771m + terminal (growth +0.7%) $816m = $3,587m, $10.14 a share, 8.1x after-tax TTM PE FRE

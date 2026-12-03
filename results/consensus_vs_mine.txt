@@ -1,0 +1,15 @@
+2027 FRE by segment, base case ($m), against trailing 12 months to Q3 2026
+   Global Private Equity  TTM   540.3   2027   554.3   +2.6%
+   Global Credit          TTM   425.8   2027   428.5   +0.6%
+   Carlyle AlpInvest      TTM   274.6   2027   291.6   +6.2%
+   Total                  TTM  1240.7   2027  1274.3   +2.7%
+
+2027 DE a share: mine $4.34; consensus $4.84 (Seeking Alpha), $5.04 (Nasdaq)
+   to reach Seeking with my carry ($100m a quarter) and costs, 2027 FRE needs $1,476m, +201m above mine (+19% on TTM)
+      the same 201m could come from realized carry instead, about $50m a quarter on top of my $100m
+   to reach Nasdaq with my carry ($100m a quarter) and costs, 2027 FRE needs $1,556m, +282m above mine (+25% on TTM)
+      the same 282m could come from realized carry instead, about $70m a quarter on top of my $100m
+
+Management's end-2028 target: FRE $1.9bn+; mine for 2028 $1,302m, DE $4.48 against $6.00+
+With Credit at the 3.6% central fee growth from credit_fee_split.py instead of 1%, 2027 FRE rises $7m. It closes little of the gap.
+Q4 2026: "full year FRE to be the highest in our firm's history" (CFO) needs Q4 FRE above $286m (FY2025 $1,236.2m less 9M 2026 $950.3m)

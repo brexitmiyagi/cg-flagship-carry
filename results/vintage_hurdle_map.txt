@@ -1,0 +1,22 @@
+Fund                         net IRR   vs 8% hurdle
+KKR Americas Fund XII          19.0%   clear
+Blackstone BCP Asia I          19.0%   clear
+KKR Asian Fund III             18.0%   clear
+TPG TPG VIII                   13.0%   clear
+Apollo Fund IX                 12.0%   clear
+TPG Asia VII                   10.0%   within 2 pts
+Blackstone BCP VIII             9.0%   within 2 pts
+KKR European Fund V             8.2%   within 2 pts
+Carlyle CP VII                  8.0%   within 2 pts
+Carlyle CAP V                   5.0%   below hurdle
+Carlyle CEP V                    Neg   negative
+
+Peer funds (KKR, Apollo, Blackstone, TPG): 7, within 2 points of 8%: 2
+  KKR European Fund V, TPG Asia VII
+Peer US flagships: KKR Americas Fund XII 19.0%, Apollo Fund IX 12%, TPG TPG VIII 13%
+  median 13.0%, within 2 points of 8%: 0 of 3
+Carlyle 2018 buyout funds: CP VII 8%, CAP V 5%, CEP V Neg, all at or below 8%
+10-year average 2017: 2.33%, hurdle spread 5.67 points
+10-year average 2018: 2.91%, hurdle spread 5.09 points
+10-year average 2019: 2.14%, hurdle spread 5.86 points
+10-year on 27 Nov 2026: 4.94%, hurdle spread 3.06 points

@@ -1,0 +1,68 @@
+1) Catch-up fees stripped out (annualized rate excludes catch-up; fees ex catch-up = rate x average FEAUM x 3/4)
+   Carlyle AlpInvest: 9M fees reported $352.5m -> $354.1m (+0.5%); ex catch-up about $300m -> $341m (+13.9%); implied catch-up about $53m and $13m; exit run-rate (rate x period-end FEAUM) +6.6%
+      rates are rounded to 0.01 points, which moves the ex catch-up figure by about +/-$3m
+   Global Credit: 9M fees reported $456.1m -> $457.1m (+0.2%); ex catch-up about $446m -> $450m (+0.9%); implied catch-up about $10m and $7m; exit run-rate (rate x period-end FEAUM) -4.7%
+      rates are rounded to 0.01 points, which moves the ex catch-up figure by about +/-$6m
+   AlpInvest FRE ex catch-up: lower bound using only the $31.1m Q3 difference Carlyle states: +16.8%; using my implied catch-up: +24.2%
+
+2) Global Credit FRE bridge, 9 months 2026 against 2025 ($m)
+   fund management fees                        +1.0
+   transaction and capital markets fees       +36.9
+   fee related performance revenues           +34.3
+   cash compensation                          -24.2
+   G&A                                        -20.6
+   depreciation                                -3.1
+   FRE change                                 +24.3
+   holding capital markets fees at 2025 and removing the ~$19m one-off ABF catch-up: FRE $267.8m vs $299.4m, -10.6%
+
+3) Annualized management fee rate ex catch-up (year to date) and fee-earning AUM, 12 quarters
+   2023-12-31: PE 1.22% on $106.7bn | Credit 0.39% on $155.2bn | AlpInvest 0.60% on $45.5bn
+   2024-03-31: PE 1.15% on $104.0bn | Credit 0.35% on $153.4bn | AlpInvest 0.61% on $46.8bn
+   2024-06-30: PE 1.16% on $103.7bn | Credit 0.36% on $155.4bn | AlpInvest 0.62% on $48.2bn
+   2024-09-30: PE 1.15% on $103.5bn | Credit 0.36% on $159.2bn | AlpInvest 0.65% on $50.9bn
+   2024-12-31: PE 1.17% on $98.0bn | Credit 0.36% on $154.2bn | AlpInvest 0.66% on $52.1bn
+   2025-03-31: PE 1.13% on $98.7bn | Credit 0.35% on $160.7bn | AlpInvest 0.66% on $54.4bn
+   2025-06-30: PE 1.16% on $102.3bn | Credit 0.36% on $162.8bn | AlpInvest 0.67% on $59.6bn
+   2025-09-30: PE 1.17% on $101.1bn | Credit 0.37% on $167.2bn | AlpInvest 0.69% on $63.6bn
+   2025-12-31: PE 1.17% on $101.4bn | Credit 0.36% on $169.5bn | AlpInvest 0.68% on $66.0bn
+   2026-03-31: PE 1.13% on $99.1bn | Credit 0.35% on $166.4bn | AlpInvest 0.67% on $67.9bn
+   2026-06-30: PE 1.14% on $96.6bn | Credit 0.35% on $167.6bn | AlpInvest 0.68% on $70.2bn
+   2026-09-30: PE 1.14% on $96.1bn | Credit 0.36% on $163.7bn | AlpInvest 0.67% on $69.9bn
+
+4) Pending fee-earning AUM and what fees did
+   2023Q1: $13bn
+   2023Q2: $15bn
+   2023Q3: $10bn
+   2023Q4: $15bn
+   2024Q1: $15bn
+   2024Q2: $18bn
+   2024Q3: $21bn
+   2024Q4: $23bn
+   2025Q1: $26bn
+   2025Q2: $18bn
+   2025Q3: $19bn
+   2025Q4: $17bn
+   2026Q1: $21bn
+   2026Q2: $28bn
+   2026Q3: $28bn
+   Pending was $21bn at Q3 2024 and $19bn at Q3 2025. Fund management fees for 9M 2026 were $1,651.5m against $1,689.0m (-2.2%).
+   The $230m claim on $28bn is 0.82% of pending AUM, gross of step-downs and realizations
+
+5) Capital return net of stock pay, 9 months 2026 ($m)
+   dividends 376.6 + open-market buybacks 490.0 + tax withholding on vesting 229.3 = 1095.9; less stock pay 336.6 = 759.3
+   annualized against $14,511m market value: headline 10.1%, net of stock pay 7.0%
+   32% of the $719.3m 'repurchased or withheld' was tax withholding on vesting stock; 6.9m net new shares went out for awards against 14.96m bought or withheld
+
+6) Investor re-up census, CP VII to CP VIII (plans whose own reports give both commitments)
+   Washington State Investment Board            CP VII   600  CP VIII    300  (2026-03-31) 
+   Minnesota State Board of Investment          CP VII   150  CP VIII    150  (2026-03-31) 
+   California State Teachers' Retirement System CP VII   500  CP VIII      0  (2024-06-30) CP VIII not in the fund list
+   CalPERS                                      CP VII   300  CP VIII    375  (2023-12-31) CalPERS shows $600.2m paid in against a $300m CP VII commitment; the commitment figure may reflect a later sale or restatement
+   Oregon PERS (OPERF)                          CP VII     0  CP VIII      0  (2026-03-31) neither fund listed
+   Florida SBA                                  CP VII   100  CP VIII      -  (2025-12-31) CP VIII not found in the document read
+   Kentucky TRS                                 CP VII     -  CP VIII listed  (2025-12-31) CP VIII held (market value $25.4m); CP VII not listed; values not commitments
+   4 plans with both: $1,550m -> $825m (-47%); fund as a whole -20.1%. Excluding CalPERS (commitment figure in doubt): $1,250m -> $450m (-64%)
+
+7) Accrued carry into cash, 2026 ($m)
+   net accrued performance revenues $2,859.3m at end-2025, $2,135.8m at 30 Sep; realized net performance revenues 9M $234.9m
+   8.2% of the opening balance became cash in nine months; the balance fell $723.5m, of which CP VII $691m

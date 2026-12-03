@@ -1,0 +1,12 @@
+1) DE = 95 + 0.330 x segment revenue (R2 0.92, five quarters)
+   at the $854.0m Q4 revenue consensus: DE $377m pre-tax, $0.90 a share at 16% tax
+   at the weakest DE margin of the five quarters (40.0%): $0.81
+   consensus DE $0.55 (SA, 17 analysts) and $0.58 (Nasdaq, 7)
+   management's FRE guidance alone (bottom of the range, Q4 FRE $311m, less $24m net interest, no carry): $0.68
+
+2) Carry rule: change in carry = -0.0060 x remaining value + 0.279 x change in total value (16 quarters at an 8% net IRR)
+   2 Dec: Medline $38.03 (+9.6% since 30 Sep), StandardAero $28.93 (+35.5%); CP VII value change $1,144m
+   carry at 31 Dec if prices hold: $229m (quarterly toll -91m already taken)
+   with StandardAero where it is, carry falls to $100m at Medline $34.94 (-8% from 1 Dec)
+   if both fall together: carry reaches $100m after a -6% move in both (Medline $35.87, StandardAero $27.28)
+   the out-of-sample error of this rule was about $26m a quarter (carry_model.py)

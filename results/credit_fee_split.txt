@@ -1,0 +1,20 @@
+1) Fee rate on each part, % a year (least squares on 11 year-to-date rates; 5th to 95th percentile under rounding)
+   funds (commitments, invested capital, NAV)        0.81%   range  0.47% to  1.16%
+   CLOs (collateral at par)                          0.54%   range  0.41% to  0.67%
+   fair value and gross assets (Fortitude, BDCs)     0.13%   range -0.03% to  0.30%
+   correlation of the parts' shares: -0.98, -0.96. The split is weakly identified.
+   checks from the filings: Carlyle Secured Lending (CGBD) pays 1.50% on gross assets, 1.00% above its leverage threshold;
+   those assets sit in the fair-value part with Fortitude, so Fortitude's own rate is below that part's average. No Fortitude fee rate is disclosed.
+
+2) Run-rate fees by part (rate x fee-earning AUM), Q3 2025 against Q3 2026, $m, central rates
+   funds (commitments, invested capital, NAV)          223 ->    264  (+41)
+   CLOs (collateral at par)                            238 ->    219  (-19)
+   fair value and gross assets (Fortitude, BDCs)       126 ->    120  (-7)
+   total 588 -> 603 (+2.6%); fee-earning AUM -2.1%
+   across the rounding draws: -1.0% to +6.3%, positive in 89% of draws
+
+3) Funds grew +56% since end-2023, +45% without the $2,385m Q3 2026 jump in commitment-based AUM
+   (the 10-Q lists fee-paying capital raised in aviation among Q3 inflows). Trends: funds +14.4% a year, CLOs -7.4% a year.
+   next 12 months, fair-value part flat: central +3.6%, range +1.6% to +5.6%, positive in 100% of draws
+   next 12 months, fair-value part -5% a year (rates up): central +2.6%, range -0.7% to +5.8%, positive in 91% of draws
+   at central rates, funds need to grow 6.2% a year to offset the CLO trend; their trend is 14.4%

@@ -1,0 +1,8 @@
+Step-downs still ahead (after Sep 2026):
+  2027: CP VIII Oct 2027 ($14,797m committed, 83% invested), CP Growth Oct 2027 ($1,283m committed, 58% invested), CRSEF II Aug 2027 ($1,187m committed, 45% invested), SASOF V Jan 2027 ($975m committed, 82% invested) -> $18,242m
+  2028: NGP XIII Feb 2028 ($2,300m committed, 70% invested), CCOF III - Levered Oct 2028 ($4,678m committed, 104% invested) -> $6,978m
+  2029: CICF II Dec 2029 ($2,319m committed, 22% invested) -> $2,319m
+  2030: CAP VI Jun 2030 ($2,886m committed, 30% invested), CRP X Jul 2030 ($9,000m committed, 11% invested) -> $11,886m
+  2032: CCOF IV - Levered Jan 2032 ($2,248m committed, 7% invested) -> $2,248m
+Funds that started charging since 2024: CAP VI Jun 2024 $2,886m, CRP X Apr 2025 $9,000m, CCOF IV - Levered Jul 2026 $2,248m, CICF II Mar 2024 $2,319m
+CP VIII: if its fee basis moves from $14,797m of commitments to $12,225m invested, the base falls $2,572m; at the segment's blended 1.13% that is $29m a year, before any cut in the rate and before realized companies leave the base

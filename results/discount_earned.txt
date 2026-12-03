@@ -1,0 +1,55 @@
+1) 2017-2019 flagship and regional flagship buyout funds, 30 Sep 2026 (GP fund tables)
+   fund                          net IRR   gross realized / invested
+   KKR Americas Fund XII           19.0%   1.73x
+   KKR Asian Fund III              18.0%   1.51x
+   KKR European Fund V              8.2%   0.57x
+   Apollo Fund IX                    12%   0.85x
+   Blackstone BCP VIII                9%   n/a (invested not reported)   <- investment period starts Feb 2020, outside the window, shown for reference
+   Blackstone BCP Asia I             19%   n/a (invested not reported)
+   TPG TPG VIII                      13%   0.59x
+   TPG Asia VII                      10%   0.90x
+   Carlyle CP VII                     8%   0.77x
+   Carlyle CAP V                      5%   0.45x
+   Carlyle CEP V                    Neg%   0.29x
+   peer funds in window: 7; within 2 points of 8%: 2 (KKR European Fund V, TPG Asia VII)
+   left out by the rule, for example: Carlyle CETP IV (2019, Europe technology) at 18% net; TPG Growth IV (2017) at 12% net
+   CP VII ranks 5 of 9 on gross realized / invested (0.77x)
+
+2) Washington State Investment Board, 31 Mar 2026, net to the LP (one LP, one method, one quarter lag)
+   Blackstone Capital Partners Asia     net IRR 19.23%   distributed / paid-in 1.27x   TVPI 1.8x
+   KKR Americas Fund XII                net IRR 19.36%   distributed / paid-in 1.20x   TVPI 2.3x
+   KKR Asian Fund III                   net IRR 18.45%   distributed / paid-in 1.17x   TVPI 2.0x
+   Carlyle Partners VII                 net IRR  8.02%   distributed / paid-in 0.65x   TVPI 1.5x
+   KKR European Fund V (USD)            net IRR  9.45%   distributed / paid-in 0.46x   TVPI 1.4x
+   TPG Partners VIII                    net IRR 13.04%   distributed / paid-in 0.43x   TVPI 1.5x
+   Blackstone Capital Partners VIII     net IRR 10.07%   distributed / paid-in 0.37x   TVPI 1.3x
+
+3) Successor fund size against predecessor (committed capital)
+   Carlyle    US flagship             CP VII $ 18.5bn -> CP VIII                  $ 14.8bn  -20.1%  (-6.3% a year over 3.4 years)
+   Apollo     US flagship            Fund IX $ 24.7bn -> Fund X                   $ 19.9bn  -19.6%  (-4.3% a year over 5.0 years)
+   Blackstone US flagship           BCP VIII $ 25.8bn -> BCP IX                   $ 21.8bn  -15.5%  (-4.0% a year over 4.2 years)
+   TPG        US flagship           TPG VIII $ 11.5bn -> TPG IX                   $ 12.0bn   +4.4%  (+1.5% a year over 3.0 years)
+   TPG        US flagship             TPG IX $ 12.0bn -> TPG X                    $ 13.8bn  +15.0%  (+4.8% a year over 3.0 years)
+   KKR        US flagship  Americas Fund XII $ 13.5bn -> North America Fund XIII  $ 18.4bn  +36.3%  (+8.0% a year over 4.0 years)
+   Carlyle    regional                 CAP V $  6.6bn -> CAP VI                   $  2.9bn  -56.0%  (-12.8% a year over 6.0 years)
+   KKR        regional        Asian Fund III $  9.0bn -> Asian Fund IV            $ 14.7bn  +63.7%  (+17.9% a year over 3.0 years)
+   KKR        regional       European Fund V $  6.4bn -> European Fund VI         $  7.5bn  +17.8%  (+5.6% a year over 3.0 years)
+   TPG        regional              Asia VII $  4.6bn -> Asia VIII                $  5.3bn  +13.6%  (+2.6% a year over 5.0 years)
+   Blackstone regional            BCP Asia I $  2.4bn -> BCP Asia II              $  6.8bn  +180.6%  (+31.7% a year over 3.8 years)
+
+4) Fee business priced at $10,460m; after-tax TTM FRE: Global Private Equity $443m, Global Credit $349m, Carlyle AlpInvest $225m
+   multiple the price leaves for private equity, given multiples on Credit and AlpInvest:
+     Credit 12x, AlpInvest 11x -> private equity 8.6x
+     Credit 15x, AlpInvest 14x -> private equity 4.7x
+     Credit 17.8x, AlpInvest 17.8x -> private equity 0.5x
+   fair multiple for a fee stream that, at an 12% cost of equity and full payout:
+     shrinks like CP VII to CP VIII: 5.5x
+     holds its size: 8.5x
+     shrinks like CAP V to CAP VI: 4.1x
+   at Credit 15x and AlpInvest 14x, the price pays 4.7x for private equity against 5.5x fair if CP IX shrinks again: $1.07 a share of the discount is not earned
+
+5) Value by CP IX outcome (2027 FRE from quarterly_model.py, after 18% tax)
+   Bear (no CP IX, private equity shrinks like CAP V): PE 4.1x, Credit 11x, AlpInvest 10x -> $29.15, total return -25.5%
+   Base (CP IX 20% smaller, like CP VIII was): PE 5.5x, Credit 15x, AlpInvest 14x -> $40.44, total return +2.0%
+   Bull (CP IX the size of CP VIII): PE 8.5x, Credit 18x, AlpInvest 17x -> $51.88, total return +30.0%
+   target = base case $40.44; BUY needs 15%+ expected return, so below $36.38; SELL above $41.84

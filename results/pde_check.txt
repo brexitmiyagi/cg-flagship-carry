@@ -1,0 +1,8 @@
+P/DE 2027: 9.4x on mine, 8.5x Seeking Alpha, 8.1x Nasdaq; dividend yield 3.4%
+my 2027 DE $4.34 = fees $3.18 + realized carry $1.00 + principal and interest $0.16
+at 9.4x, the carry dollar is priced at $9.43 a share; the whole accrued balance is $6.04 a share before tax, 1.56x it, and I value it at $3.38
+carry, investments and net debt: $7.84 a share; the price leaves $33.16 for fees, 10.4x my 2027 fee DE
+
+buyback 9M 2026: $490m, 10.6m shares; 6.9m issued for awards; share count -1.0%; Q2 $300m, Q3 $125m; $1510m left, 10.4% of market value
+
+net accrued carry: $2,859m at end 2025, $2,136m at 30 Sep 2026

@@ -1,0 +1,8 @@
+implied vol: Medline 34.8% (7 quotes), StandardAero 38.6% (3 quotes); daily correlation 2025-12-17 to 2026-11-27: 0.29 (237 days)
+quotes are 27 Nov closing bids and asks, several wide and thinly traded
+carry at 31 Dec if prices hold: $341m (model B)
+joint Medline/StandardAero, 200,000 draws: P(carry < $100m) 12.1%, P(carry = 0) 4.60%, expected $355m
+
+Medline exposure through carry: 149,840,271 x 0.279 / 353.9m = 0.118 Medline shares per Carlyle share (pre-tax)
+a 10% Medline move = $0.49 per Carlyle share = 1.2% of the price
+Feb 19 2027 $40 put at 35% vol: model value $1.96, delta -0.37; per 1,000 Carlyle shares 3.2 contracts, quoted bid/ask $2.00/$2.35 -> about $742 at the ask, 1.82% of a $40,700 position

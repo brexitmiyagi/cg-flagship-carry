@@ -1,0 +1,24 @@
+1) Same basis, after-tax TTM FRE at 18% for everyone
+   CG   market value $14,511m, fee business $10,460m, TTM FRE $1,241m -> 10.3x
+   BX   market value $152,329m, fee business $141,888m, TTM FRE $6,439m -> 26.9x
+   TPG  market value $19,035m, fee business $17,961m, TTM FRE $1,209m -> 18.1x
+   ARES market value $47,419m, fee business $47,340m, TTM FRE $2,007m -> 28.8x
+
+2) Cases (2027 FRE: Global Private Equity $566m, Global Credit $460m, Carlyle AlpInvest $297m)
+   Bear: $34.31 a share, total return -12.9%
+   Base: $47.71 a share, total return +19.8%
+   Bull: $59.36 a share, total return +48.2%
+   162 rolling 12-month returns since 2012: below +3.4% 40%, above +34.0% 27%, between 33%
+   history-weighted target $45.58, total return +14.6%; with my earlier 30/50/20 weights $46.02
+   HOLD above $40.85 (expected return under 15%), SELL above $46.98
+
+3) Base case per share by FRE tax rate (rows) and credit multiple (columns)
+              13x      14x      15x      16x      17x
+   12%     48.25    49.40    50.54    51.68    52.83
+   15%     46.92    48.02    49.12    50.23    51.33
+   18%     45.58    46.64    47.71    48.77    49.84
+   21%     44.24    45.27    46.29    47.32    48.34
+   24%     42.90    43.89    44.88    45.86    46.85
+
+price implies 10.3x after-tax TTM FRE; perpetual growth with full payout: +0.3% at 10%, +1.3% at 11%, +2.3% at 12%
+dividend $1.40 against my 2026 DE $4.20 = 33% payout; against consensus $3.63 = 39%

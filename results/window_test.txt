@@ -1,0 +1,37 @@
+break-even for the SELL: $338m a year; $41 implies $249m a year
+
+every window of consecutive periods ($m a year of new net carry, value a share, SELL holds or not)
+     2021 to 2021      +3,092   $ 84.92   SELL breaks
+     2021 to 2022      +2,081   $ 69.29   SELL breaks
+     2021 to 2023      +1,036   $ 53.15   SELL breaks
+     2021 to 2024        +958   $ 51.95   SELL breaks
+     2021 to 2025        +862   $ 50.47   SELL breaks
+     2021 to 9M2026      +665   $ 47.42   SELL breaks
+     2022 to 2022      +1,069   $ 53.66   SELL breaks
+     2022 to 2023          +7   $ 37.26   SELL holds
+     2022 to 2024        +247   $ 40.96   SELL holds
+     2022 to 2025        +305   $ 41.85   SELL holds
+     2022 to 9M2026      +154   $ 39.52   SELL holds
+     2023 to 2023      -1,055   $ 20.85   SELL holds
+     2023 to 2024        -165   $ 34.60   SELL holds
+     2023 to 2025         +50   $ 37.92   SELL holds
+     2023 to 9M2026       -91   $ 35.75   SELL holds
+     2024 to 2024        +725   $ 48.35   SELL breaks
+     2024 to 2025        +602   $ 46.45   SELL breaks
+     2024 to 9M2026      +260   $ 41.17   SELL holds
+     2025 to 2025        +479   $ 44.54   SELL breaks
+     2025 to 9M2026        -6   $ 37.06   SELL holds
+   9M2026 to 9M2026      -651   $ 27.08   SELL holds
+
+multi-period windows: 15, from $-165m to $+2,081m a year; SELL breaks in 6 of them
+starting 2022 or later: 10 windows, $-165m to $+602m; SELL breaks in 1
+
+2023 onward (10-year averaged 4.21% in 2024, 4.29% in 2025):
+   $-91m a year, value $35.75
+
+drop one period from 2022 to Q3 2026:
+   without 2022   $     -91m a year  value $ 35.75
+   without 2023   $    +476m a year  value $ 44.50
+   without 2024   $      +1m a year  value $ 37.17
+   without 2025   $     +67m a year  value $ 38.18
+   without 9M2026 $    +305m a year  value $ 41.85

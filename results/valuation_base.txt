@@ -1,0 +1,49 @@
+1) Stock pay. Carlyle, Blackstone and TPG define FRE to exclude equity-based compensation, and Ares adds
+   equity compensation back in its reconciliation, so the four are on the same basis. Charging all of it to fees:
+   CG    10.3x as reported; stock pay $449m a year (36% of FRE); after stock pay  16.1x
+   TPG   18.1x as reported; stock pay $934m a year (77% of FRE); after stock pay  79.5x
+   BX    26.9x as reported; stock pay $1,695m a year (26% of FRE); after stock pay  36.5x
+   ARES  28.8x as reported; stock pay $625m a year (31% of FRE); after stock pay  41.8x
+
+2) Growth, 9 months 2026 against 9 months 2025
+   CG Global Credit           management fees  +0.2%   FRE  +8.1%
+   CG AlpInvest               management fees  +0.5%   FRE  +0.4%
+   CG Global Private Equity   management fees  -4.6%   FRE  -4.8%
+   BX Credit & Insurance      management fees +13.5%   FRE  +1.9%
+   Ares (whole firm)          management fees +13.9%   FRE +18.6%   FRE margin 42.4%
+   multiple of after-tax FRE for g1 growth for 5 years then 3%, at 11.75%:
+     0%: 10.4x
+     4%: 12.3x
+     8%: 14.4x
+     14%: 18.3x
+   Ares at 28.6x implies more than 14% for five years on this method; Carlyle Credit grows fees at 0%, FRE at 8%
+
+3) Fee business priced at $10,460m. Private equity fee schedule, base: $3,236m (7.3x after-tax TTM)
+   That leaves $7,224m for Credit and AlpInvest, 12.6x their $574m of after-tax TTM FRE
+   the price is betting Credit and AlpInvest grow about 4.6% a year for five years, then 3%
+
+4) Cases. Credit and AlpInvest: 10.4x (0% growth), 12.3x (4%), 14.4x (8%). Carry 50/75/100%, investments 80/90/100%
+   base $38.04  (total return -3.8%)
+   one lever at a time from the base:
+     CP IX: no fund (PE bear schedule)                $ 36.41  (-1.64)
+     CP IX: same size as CP VIII (PE bull schedule)   $ 39.04  (+0.99)
+     Credit and AlpInvest at 0% growth                $ 34.98  (-3.06)
+     Credit and AlpInvest at 8% growth                $ 41.57  (+3.53)
+     carry 50%, investments 80%                       $ 35.59  (-2.45)
+     carry 100%, investments 100%                     $ 40.50  (+2.45)
+   all levers together: bear $30.89, bull $45.02
+   target $38.04; BUY below $34.30 (15% expected return), SELL above $39.44
+
+5) Latest flagship buyout fund against the firm's annual FRE (9 months 2026 x 4/3; TPG and CG trailing 12 months)
+   CG   CP VIII              $ 14.8bn = 11.9x annual FRE; a 20% smaller successor removes 2.4x of FRE in commitments
+   TPG  TPG X                $ 13.8bn = 11.4x annual FRE; a 20% smaller successor removes 2.3x of FRE in commitments
+   BX   BCP IX               $ 21.8bn =  3.3x annual FRE; a 20% smaller successor removes 0.7x of FRE in commitments
+   KKR  North America XIII   $ 18.4bn =  3.9x annual FRE; a 20% smaller successor removes 0.8x of FRE in commitments
+   private equity share of FRE: Carlyle 44%, Blackstone 39% (its PE segment includes much more than BCP)
+
+6) CP IX trigger from Carlyle's own filings
+   CP VIII: $10.5bn at 2021-09-30 against $14.8bn final = 71%
+   CP VII: $14.1bn at 2017-12-31 against $18.5bn final = 76%
+   to match CP VIII from outside investors alone, CP IX needs about $10.5bn of third-party commitments at first close, excluding Potomac
+   in line with the base case (20% smaller): about $8.4bn excluding Potomac
+   Potomac commits more than $5bn (Q3 2026 call), so a headline first close needs to be above about $15.5bn to clear the BUY bar

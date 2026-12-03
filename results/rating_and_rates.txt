@@ -1,0 +1,11 @@
+beta 1.45, ERP 4.62%, price $41.00
+ 10-year     CoE    value  carry %   return  SELL line  rating
+   3.50%  10.20%    43.57      60%    +9.7%      +5.2%  HOLD
+   3.75%  10.45%    42.46      59%    +7.0%      +5.5%  HOLD
+   4.00%  10.70%    41.41      58%    +4.4%      +5.7%  SELL
+   4.25%  10.95%    40.42      58%    +2.0%      +6.0%  SELL
+   4.50%  11.20%    39.49      57%    -0.3%      +6.2%  SELL
+   4.75%  11.45%    38.60      57%    -2.4%      +6.5%  SELL
+   5.06%  11.76%    37.57      56%    -4.9%      +6.8%  SELL
+SELL holds while the 10-year is above about 3.88% (cost of equity 10.59%), all else equal
+at today's inputs: value $37.57; SELL above $36.50, BUY below $33.38

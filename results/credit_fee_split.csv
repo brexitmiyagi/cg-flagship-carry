@@ -1,0 +1,4 @@
+part,rate_central_pct,rate_p5_pct,rate_p95_pct,runrate_fees_q3_2025_m,runrate_fees_q3_2026_m
+"funds (commitments, invested capital, NAV)",0.81,0.47,1.16,223,264
+CLOs (collateral at par),0.54,0.41,0.67,238,219
+"fair value and gross assets (Fortitude, BDCs)",0.13,-0.03,0.30,126,120

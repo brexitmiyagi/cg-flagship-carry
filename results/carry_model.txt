@@ -1,0 +1,18 @@
+A, all 16 quarters: -125m a quarter + 0.268 x dTV, R2 0.90
+B, all 16 quarters: -0.0060 x remaining value + 0.279 x dTV, R2 0.91; toll at $15,136m remaining = -91m a quarter (at $22,117m it was -133m)
+
+Out of sample, fit on 9 quarters to Q4 2024: A -169 + 0.322x, B -0.0076 x RV + 0.326x
+quarter     actual   A (floored)   B (floored)
+2025-03-31     595        576          575
+2025-06-30     658        660          660
+2025-09-30     438        380          378
+2025-12-31     692        665          677
+2026-03-31     409        355          353
+2026-06-30     256        246          286
+2026-09-30       1          0            0
+mean absolute error over 7 quarters: A 24m, B 26m (carry level, one quarter ahead)
+
+31 Dec 2026 if 2 Dec prices hold (CP VII value +1,144m so far in Q4): A 183m, B 229m
+
+biggest misses: 2023-06-30 -133m, 2026-09-30 +108m, 2024-03-31 +59m, 2024-09-30 +59m
+correlation of the miss with realized value that quarter: -0.04

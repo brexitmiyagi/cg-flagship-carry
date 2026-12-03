@@ -1,0 +1,37 @@
+1) Loans the filings put a size on, and loan-to-value when disclosed
+   Legence (Blackstone): $650m on 75,703,702 shares and units at $40.77 on 21 Nov 2025 = 21%
+   Primo (One Rock): $350m on 58,000,000 at $28.59 (Nov 2024) = 21%; $850m on 124,000,000 at $35.49 (31 Mar 2025) = 19%
+   Bumble (Blackstone): $209.0m on 54,077,384 shares and exchangeable units at $6.07 (14 Aug 2025) = 64%, units counted at the share price
+   GMR (KKR, Ares, HPS): about $500m at the IPO, collateral 60.6% of the company including warrants (no LTV)
+   peak disclosed borrowing across the four: $2,209m
+
+2) Pledged stock behind the loans, at the 2026-11-27 close
+   Medline        Carlyle funds                     176,362,328  $  7,264m  loan not disclosed
+   Medline        Blackstone funds                  128,948,733  $  5,311m  loan not disclosed
+   Ingram Micro   Platinum Equity (Ingram Holdco)   177,478,218  $  4,962m  loan not disclosed
+   Legence        Blackstone                         75,703,702  $  2,635m  loan $650m
+   Primo Brands   One Rock (Triton Water)            77,206,737  $  1,783m  loan $850m
+   Bumble         Blackstone                         15,901,210  $     95m  loan $9.4m
+   total $22,051m; Medline $12,576m (57%) with no loan size disclosed; Carlyle's Medline $7,264m
+
+3) Stress
+   Primo: $35.49 (31 Mar 2025) to $15.47 (8 Dec 2025) -56%; $850m on 124m at $15.47 = 44% if the balance was unchanged
+   Legence: $102.27 high to $34.81 -66%; $650m on the Nov 2025 collateral = 25% if unchanged
+   Bumble 2025-08-14  loan $ 209.0m  pledged  54,077,384  price $6.07  LTV 64%
+   Bumble 2025-09-30  loan $ 105.8m  pledged  37,387,500  price $6.09  LTV 46%
+   Bumble 2025-11-26  loan $  79.3m  pledged  37,387,500  price $3.53  LTV 60%
+   Bumble 2026-03-19  loan $  55.2m  pledged  29,909,996  price $3.74  LTV 49%
+   Bumble 2026-06-18  loan $  28.9m  pledged  22,432,496  price $2.96  LTV 43%
+   Bumble 2026-09-29  loan $  18.8m  pledged  18,664,720  price $2.57  LTV 39%
+   Bumble 2026-10-13  loan $   9.4m  pledged  15,901,210  price $5.95  LTV 10%
+
+4) Final prospectuses (424B4) that mention a margin loan, any context (includes lock-up carve-outs)
+   2018:   3 of   400  0.8%
+   2019:  11 of   388  2.8%
+   2020:  12 of   712  1.7%
+   2021:  18 of  1324  1.4%
+   2022:   7 of   311  2.3%
+   2023:  10 of   351  2.8%
+   2024:  20 of   425  4.7%
+   2025:  26 of   557  4.7%
+   2026:  23 of   428  5.4%

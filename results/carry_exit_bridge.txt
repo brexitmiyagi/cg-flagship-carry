@@ -1,0 +1,14 @@
+1) CP VII: remaining value about $16,280m at 2026-12-02 prices; carry to Carlyle about $229m (carry rule)
+   listed stakes: Medline 149.8m shares x $38.03 = $5,698m; StandardAero 84.6m x $28.93 = $2,447m
+   together $8,146m, 50% of remaining value
+   selling 25% of both: about $29m of realized carry, assuming carry comes out pro rata to value sold
+   selling 50% of both: about $57m of realized carry, assuming carry comes out pro rata to value sold
+   selling 100% of both: about $115m of realized carry, assuming carry comes out pro rata to value sold
+   the November Medline sale was about 6% of CP VII's Medline shares (10.36m of 160.2m)
+
+2) Whole firm: net accrued carry $2,135.8m at 30 Sep 2026
+   $100.0m a quarter = $400m a year = 19% of the balance (my assumption)
+   $150.0m a quarter = $600m a year = 28% of the balance (Seeking Alpha 2027 consensus)
+   $170.0m a quarter = $680m a year = 32% of the balance (Nasdaq 2027 consensus)
+   $ 84.6m a quarter = $338m a year = 16% of the balance (last seven quarters)
+   for comparison: Carlyle realized 17.4% a year over 2022 to 2025 and 13.1% in 2025; Blackstone 27.5% in 2025 (peer_carry_conversion.py)

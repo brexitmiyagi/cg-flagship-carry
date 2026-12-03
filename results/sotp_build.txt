@@ -1,0 +1,49 @@
+Price $41.00 (2 Dec 2026 close), 353.9m shares, after-tax FRE at 18% tax, 11.75% cost of equity (cost_of_equity.py), growth for 5 years then 3%
+
+part                               after-tax FRE $m  multiple   growth  value $m  $/share
+Private equity (fund-by-fund fees)              443      7.3x schedule     3,236     9.14
+Global Credit                                   349     10.8x      +1%     3,781    10.68
+Carlyle AlpInvest                               225     15.6x     +10%     3,524     9.96
+Fee business                                  1,017     10.4x             10,541    29.78
+Net accrued carry, 56% of $2,136m (after tax)                    1,196     3.38
+Investments after CLO borrowings, 90% of $3,348m                 3,013     8.51
+Debt less cash ($3,017m - $1,584m)                              -1,433    -4.05
+Value per share                                                 13,317    37.63
+
+Reconciliation, AlpInvest at 10%:
+   carry and investments at full value, the price leaves 10.6x for Credit, about +0.5% growth
+   with my 56%/90% haircuts, the price leaves 14.2x for Credit, about +7.7% growth
+   base minus price = Credit at 10.8x instead of 10.6x (+$0.23) less the haircuts (-$3.60) = $-3.37; check $-3.37
+
+Grid: value per share, Credit growth (rows) against AlpInvest growth (columns), base haircuts; * = within $1 of the price
+Credit\Alp       0%      2%      4%      6%      8%     10%     12%     14%
+       -6%   31.51   32.09   32.71   33.38   34.09   34.86   35.68   36.56 
+       -4%   32.23   32.81   33.43   34.09   34.81   35.58   36.40   37.27 
+       -2%   33.00   33.58   34.20   34.87   35.59   36.35   37.17   38.05 
+        0%   33.84   34.41   35.04   35.70   36.42   37.19   38.01   38.88 
+        2%   34.73   35.31   35.93   36.60   37.32   38.08   38.90   39.78 
+        4%   35.70   36.28   36.90   37.57   38.28   39.05   39.87   40.75*
+        6%   36.73   37.31   37.93   38.60   39.32   40.08*  40.90*  41.78*
+        8%   37.84   38.42   39.04   39.71   40.43*  41.19*  42.01   42.89 
+
+AlpInvest base growth 10%: between the 6.6% exit run-rate and the 13.9% nine-month figure (fee_quality.py), close to their midpoint
+
+Target $37.63: total return -4.8%; SELL above $36.56, BUY below $33.43
+One lever at a time from the base:
+   Credit grows 4%                            $ 39.05 (+1.42)
+   Credit grows 6%                            $ 40.08 (+2.46)
+   Credit shrinks 3%                          $ 35.96 (-1.67)
+   AlpInvest grows 14%                        $ 39.32 (+1.70)
+   AlpInvest grows 5%                         $ 35.80 (-1.82)
+   Carry at 75%, no tax (the old haircut)     $ 38.77 (+1.15)
+   Carry and investments at full value        $ 41.23 (+3.60)
+   Carry at the low end of its range (43%)    $ 36.85 (-0.78)
+   Carry at the high end of its range (65%)   $ 38.15 (+0.52)
+   CP IX the size of CP VIII                  $ 38.62 (+0.99)
+   CP IX the size of CP VIII and Credit at 6%  $ 41.07 (+3.6% total return)
+
+Cost of equity against terminal growth (value per share; PE fee schedule rediscounted too)
+   CoE \ terminal        2%       3%       4%
+     11.00%            38.26    40.15    42.57
+     11.75%            36.08    37.63    39.58
+     12.80%            33.51    34.71    36.19

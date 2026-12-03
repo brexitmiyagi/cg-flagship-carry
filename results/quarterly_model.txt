@@ -1,0 +1,42 @@
+
+No CP IX
+  Q4 2026: PE  146.0  Credit  115.1  AlpInvest   74.2  FRE  335.3  DE pre-tax  471.3  DE/share $1.12
+  Q1 2027: PE  134.1  Credit  106.7  AlpInvest   70.3  FRE  311.1  DE pre-tax  427.1  DE/share $1.07
+  Q2 2027: PE  133.0  Credit  107.0  AlpInvest   72.0  FRE  312.0  DE pre-tax  428.0  DE/share $1.08
+  Q3 2027: PE  132.0  Credit  107.2  AlpInvest   73.7  FRE  313.0  DE pre-tax  429.0  DE/share $1.09
+  Q4 2027: PE  123.8  Credit  107.5  AlpInvest   75.5  FRE  306.8  DE pre-tax  422.8  DE/share $1.03
+  Q1 2028: PE  122.8  Credit  107.8  AlpInvest   77.3  FRE  307.9  DE pre-tax  423.9  DE/share $1.08
+  Q2 2028: PE  121.8  Credit  108.1  AlpInvest   79.2  FRE  309.0  DE pre-tax  425.0  DE/share $1.09
+  Q3 2028: PE  120.8  Credit  108.3  AlpInvest   81.1  FRE  310.2  DE pre-tax  426.2  DE/share $1.10
+  Q4 2028: PE  119.8  Credit  108.6  AlpInvest   83.1  FRE  311.5  DE pre-tax  427.5  DE/share $1.05
+  FY2027: FRE $1,243m (PE $523m), DE/share $4.26
+  FY2028: FRE $1,239m (PE $485m), DE/share $4.32
+
+CP IX 20% smaller (11.8bn)
+  Q4 2026: PE  146.0  Credit  115.1  AlpInvest   74.2  FRE  335.3  DE pre-tax  471.3  DE/share $1.12
+  Q1 2027: PE  134.1  Credit  106.7  AlpInvest   70.3  FRE  311.1  DE pre-tax  427.1  DE/share $1.07
+  Q2 2027: PE  133.0  Credit  107.0  AlpInvest   72.0  FRE  312.0  DE pre-tax  428.0  DE/share $1.08
+  Q3 2027: PE  147.7  Credit  107.2  AlpInvest   73.7  FRE  328.7  DE pre-tax  444.7  DE/share $1.12
+  Q4 2027: PE  139.5  Credit  107.5  AlpInvest   75.5  FRE  322.5  DE pre-tax  438.5  DE/share $1.06
+  Q1 2028: PE  138.5  Credit  107.8  AlpInvest   77.3  FRE  323.6  DE pre-tax  439.6  DE/share $1.12
+  Q2 2028: PE  137.5  Credit  108.1  AlpInvest   79.2  FRE  324.8  DE pre-tax  440.8  DE/share $1.13
+  Q3 2028: PE  136.5  Credit  108.3  AlpInvest   81.1  FRE  326.0  DE pre-tax  442.0  DE/share $1.14
+  Q4 2028: PE  135.6  Credit  108.6  AlpInvest   83.1  FRE  327.2  DE pre-tax  443.2  DE/share $1.09
+  FY2027: FRE $1,274m (PE $554m), DE/share $4.34
+  FY2028: FRE $1,302m (PE $548m), DE/share $4.48
+
+CP IX = CP VIII (14.8bn)
+  Q4 2026: PE  146.0  Credit  115.1  AlpInvest   74.2  FRE  335.3  DE pre-tax  471.3  DE/share $1.12
+  Q1 2027: PE  134.1  Credit  106.7  AlpInvest   70.3  FRE  311.1  DE pre-tax  427.1  DE/share $1.07
+  Q2 2027: PE  133.0  Credit  107.0  AlpInvest   72.0  FRE  312.0  DE pre-tax  428.0  DE/share $1.08
+  Q3 2027: PE  151.7  Credit  107.2  AlpInvest   73.7  FRE  332.7  DE pre-tax  448.7  DE/share $1.13
+  Q4 2027: PE  143.4  Credit  107.5  AlpInvest   75.5  FRE  326.4  DE pre-tax  442.4  DE/share $1.07
+  Q1 2028: PE  142.4  Credit  107.8  AlpInvest   77.3  FRE  327.5  DE pre-tax  443.5  DE/share $1.13
+  Q2 2028: PE  141.4  Credit  108.1  AlpInvest   79.2  FRE  328.7  DE pre-tax  444.7  DE/share $1.14
+  Q3 2028: PE  140.5  Credit  108.3  AlpInvest   81.1  FRE  329.9  DE pre-tax  445.9  DE/share $1.15
+  Q4 2028: PE  139.5  Credit  108.6  AlpInvest   83.1  FRE  331.1  DE pre-tax  447.1  DE/share $1.10
+  FY2027: FRE $1,282m (PE $562m), DE/share $4.36
+  FY2028: FRE $1,317m (PE $564m), DE/share $4.52
+
+Consensus: Q4 2026 $0.55 (Seeking), $0.58 (Nasdaq); FY2027 $4.84 (Seeking), $5.04 (Nasdaq); FY2028 $5.92 (Nasdaq)
+Management end-2028 targets (8-K 26 Feb 2026): FRE $1.9bn+, DE $6.00+ a share

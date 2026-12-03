@@ -1,0 +1,20 @@
+1) Private equity fees and fee-earning AUM
+   GPE fee-earning AUM 101,100 -> 96,100 (-4.9%)
+   Q3 fees annualised over period-end fee-earning AUM: 1.13%
+
+2) A ninth fund the size of the eighth, at that blended rate
+   $14,797m x 1.13% = $168m of fees a year, $79m of FRE at a 47% margin
+   that is 6.4% of TTM FRE ($1,240.7m); per share at 8x $1.78, at 9x $2.01
+   gross: before any step-down on CP VIII, which Carlyle does not size
+
+3) The structured seed
+   $5,000m into CP IX = 34% of a fund the size of CP VIII
+   $3,500m of CP VII and CP VIII stakes in an $8,500m structure, about half bank debt (~$4,250m)
+   CP VII realized 77% of invested capital so far; CP VIII invested 83% of commitments
+
+4) Note 7 lines
+   accrued giveback $72.8m -> $120.2m (+65%); Carlyle's own share $68.5m, $0.19 a share; $1,500m if every fund went to zero
+   warehoused commitment $500.0m, $450.2m sold by 30 Sep, the rest in October
+
+5) Medline lock-up
+   75 days from the 17 Nov 2026 prospectus date: 2027-01-31

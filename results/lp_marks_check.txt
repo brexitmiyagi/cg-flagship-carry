@@ -1,0 +1,15 @@
+Gross carry estimated as Carlyle's net accrued carry / (1 - 64%), the firm-wide compensation share at 30 Sep 2026
+
+LP                                  fund    date         LP IRR CG IRR  LP NAV scaled  CG net value    gap
+Washington State Investment Board   CP VII  2026-03-31     8.0%     8%         15,983        15,772  +1.3%
+Minnesota State Board of Investment CP VII  2026-03-31     7.8%     8%         15,581        15,772  -1.2%
+Florida SBA                         CP VII  2025-12-31     8.0%     8%         20,107        20,190  -0.4%
+CalSTRS                             CP VII  2024-06-30     8.0%     8%         22,693        22,811  -0.5%
+CalPERS                             CP VII  2023-12-31    14.2%     8%         22,400        22,370  +0.1% (secondary buyer, paid in 200% of commitment; not comparable)
+Washington State Investment Board   CP VIII 2026-03-31    10.9%    11%         11,984        12,547  -4.5%
+Minnesota State Board of Investment CP VIII 2026-03-31    11.0%    11%         11,932        12,547  -4.9%
+
+Net IRRs: 6 LP readings, all within 0.3 points of Carlyle's figure at the same date (CalPERS excluded, see note).
+NAV scaling assumes each LP's share of the fund equals its share of commitments. Paid-in runs 84% to 108% of commitment,
+so the NAV gaps carry a few points of noise. LP NAV is also net of fund-level items Carlyle's gross value is not,
+such as subscription-line borrowing, accrued fees and expenses. With identical IRRs, a gap of a few percent points to those, not to marks.

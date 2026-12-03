@@ -1,0 +1,32 @@
+1) Floors from management, no realized carry or principal income, $24m net interest, 16% tax
+   "highest FRE in our firm's history": Q4 FRE above $286m -> DE $0.62
+   bottom of the guidance range: Q4 FRE $311m -> DE $0.68; at a 25% tax rate $0.61
+   Seeking Alpha: mean $0.55, range $0.49 to $0.62, 17 estimates (consensus last effective 2026-11-12)
+   Nasdaq: mean $0.58, range $0.51 to $0.72, 7 estimates (checked 2026-12-02)
+   The Seeking Alpha consensus was last updated a week after the Q3 report, so it isn't stale.
+   Its highest estimate, $0.62, is below the $0.68 guidance floor. Nasdaq's high, $0.72, is above it.
+   The only Q4 cost I can find in the filings that size: Carlyle's own share of accrued giveback, $68.5m ($0.19 a share),
+   which the 10-Q says "generally is not paid until the end of a fund's life".
+
+2) Carlyle DE against consensus, by quarter (actual / consensus - 1)
+   2020Q4: actual $0.64 vs $0.44 (+44%)
+   2021Q4: actual $2.01 vs $1.18 (+70%)
+   2022Q4: actual $1.01 vs $0.96 (+5%)
+   2023Q4: actual $0.86 vs $0.78 (+11%)
+   2024Q4: actual $0.92 vs $0.95 (-3%)
+   2025Q4: actual $1.01 vs $0.99 (+2%)
+   Q4 beat or met consensus in 4 of the last 5 years
+   all quarters since Q3 2020: beat or met in 19 of 25
+   $0.55 is below every quarterly consensus since 2021Q1 (lowest after that: $0.61 in 2021Q2)
+   and would be the lowest actual DE since 2020Q3 (lowest since 2021Q1: $0.58 in 2021Q1)
+
+3) Carlyle's DE tax rate, last five quarters: 2025Q3 6.0%, 2025Q4 16.3%, 2026Q1 2.5%, 2026Q2 19.0%, 2026Q3 8.2%
+   Net interest, last five quarters ($m): 2025Q3 12.1, 2025Q4 15.9, 2026Q1 21.7, 2026Q2 22.6, 2026Q3 24.0
+   Q4 DE a share, zero carry, by Q4 FRE (rows) and tax rate (columns), net interest $24m
+   FRE \ tax            8%     16%     20%     25%
+   $286m record        0.68    0.62    0.59    0.56
+   $311m guide low     0.75    0.68    0.65    0.61
+   $336m guide mid     0.81    0.74    0.71    0.66
+   the guidance-low floor falls to the top estimate ($0.62) at a 23.8% tax rate; at $30m net interest the floor is $0.67
+   my $0.80 needs realized carry plus principal income of $49m at 16% tax, $89m at 25% (on guidance-low FRE)
+   realized net carry, seven quarters to Q3 2026: $592.2m, $84.6m a quarter; Q4 2025 was $123.1m

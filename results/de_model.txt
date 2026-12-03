@@ -1,0 +1,10 @@
+FRE: FY2025 $1,236.2m; 9M 2026 $950.3m; FY2026 at +4% $1,285.6m -> Q4 $335.3m
+FRE 2027 by segment: Global Private Equity $566m (TTM $540m), Global Credit $460m (TTM $426m), Carlyle AlpInvest $297m (TTM $275m); total $1,323m
+Q4 2026: FRE    335 + net realized carry  120 + principal 40 - interest 24 =    471; tax 16%; 352.4m shares; DE/share $1.12
+Q1 2027: FRE    320 + net realized carry  100 + principal 40 - interest 24 =    436; tax 12%; 350.9m shares; DE/share $1.09
+Q2 2027: FRE    325 + net realized carry  100 + principal 40 - interest 24 =    441; tax 12%; 349.4m shares; DE/share $1.11
+Q3 2027: FRE    333 + net realized carry  100 + principal 40 - interest 24 =    449; tax 12%; 347.9m shares; DE/share $1.14
+Q4 2027: FRE    344 + net realized carry  100 + principal 40 - interest 24 =    460; tax 16%; 346.4m shares; DE/share $1.12
+FY2027 DE/share $4.46 vs consensus $4.84 (Seeking), $5.04 (Nasdaq)
+Q4 2026 consensus: $0.55 (Seeking, 17 analysts), $0.58 (Nasdaq, 7 analysts)
+FRE alone in Q4 at a 16% tax rate: $0.80 a share
